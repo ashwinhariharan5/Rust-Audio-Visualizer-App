@@ -1,0 +1,10 @@
+/Users/ashwinhariharan/Desktop/Rust-Audio-Visualizer-App/target/debug/deps/libecolor-0c7895440fc09219.rmeta: /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/lib.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/color32.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hsva_gamma.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hsva.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/rgba.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hex_color_runtime.rs
+
+/Users/ashwinhariharan/Desktop/Rust-Audio-Visualizer-App/target/debug/deps/ecolor-0c7895440fc09219.d: /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/lib.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/color32.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hsva_gamma.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hsva.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/rgba.rs /Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hex_color_runtime.rs
+
+/Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/lib.rs:
+/Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/color32.rs:
+/Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hsva_gamma.rs:
+/Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hsva.rs:
+/Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/rgba.rs:
+/Users/ashwinhariharan/.cargo/registry/src/index.crates.io-6f17d22bba15001f/ecolor-0.31.1/src/hex_color_runtime.rs:
